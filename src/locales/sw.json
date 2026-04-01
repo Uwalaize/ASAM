@@ -1,0 +1,103 @@
+{
+  "nav": {
+    "home": "Nyumbani",
+    "services": "Huduma",
+    "projects": "Miradi",
+    "products": "Bidhaa",
+    "contact": "Wasiliana"
+  },
+  "hero": {
+    "badge_year": "ILIANZISHWA 2012",
+    "badge_registered": "Imejiandikisha CRB",
+    "title_line": "Kuiwezesha Tanzania",
+    "title_highlight": "Mustakabali wa Umeme",
+    "static_text": "Kutoa ",
+    "animated_excellence": "Ubora",
+    "animated_innovation": "Ubunifu",
+    "animated_reliability": "Kuegemea",
+    "animated_quality": "Kiwango cha Juu",
+    "animated_safety": "Usalama",
+    "description": "Kuanzia majumba marefu hadi viwanda, tunatoa ubora katika uhandisi wa umeme, viyoyozi, na suluhisho kamili za ujenzi. Tunaoaminika na taasisi za serikali, makampuni makubwa, na waendelezaji binafsi kote Tanzania.",
+    "btn_projects": "Angalia Kazi Zetu",
+    "btn_quote": "Pata Bei Nafuu",
+    "years_experience": "Miaka ya Uzoefu",
+    "projects_completed": "Miradi Imekamilika",
+    "client_satisfaction": "Kuridhika kwa Wateja",
+    "scroll_text": "Tembelea Chini"
+  },
+  "services": {
+    "title": "Huduma Zetu",
+    "electrical_installation": {
+      "title": "Ufungaji wa Umeme",
+      "description": "Ufungaji kamili wa umeme kwa majengo ya makazi, biashara na viwanda kwa vifaa vya ubora na ufungaji wa kitaalamu."
+    },
+    "air_conditioning": {
+      "title": "Viyoyozi",
+      "description": "Usambazaji, ufungaji, na matengenezo ya aina zote za mifumo ya viyoyozi ikiwa ni pamoja na VRF, split units, na viyoyozi vya kati."
+    },
+    "security_systems": {
+      "title": "Mifumo ya Usalama",
+      "description": "Ufungaji wa CCTV, ua wa umeme, mifumo ya udhibiti wa uingiaji, na suluhisho kamili za usalama."
+    },
+    "electrical_products": {
+      "title": "Bidhaa za Umeme",
+      "description": "Usambazaji wa transfoma, paneli, nyaya, na vifaa vyote vya umeme vyenye ubora uliohakikishwa."
+    },
+    "plumbing_services": {
+      "title": "Huduma za Mabomba",
+      "description": "Huduma kamili za ufungaji, ukarabati, na matengenezo ya mabomba kwa aina zote za majengo."
+    },
+    "ict_solutions": {
+      "title": "Suluhisho za ICT",
+      "description": "Miundombinu ya mtandao, mawasiliano ya simu, na suluhisho za TEHAMA kwa biashara za kisasa."
+    }
+  },
+  "projects": {
+    "title": "Miradi Yetu",
+    "completed": "Miradi Iliyokamilika",
+    "ongoing": "Miradi Inayoendelea",
+    "view_all": "Angalia Miradi Yote",
+    "status_completed": "Imekamilika",
+    "status_ongoing": "Inaendelea",
+    "capacity": "Uwezo",
+    "value": "Thamani"
+  },
+  "products": {
+    "title": "Bidhaa Zetu",
+    "transformers": "Transfoma",
+    "transformers_desc": "Transfoma za nguvu hadi 25MVA",
+    "panels": "Paneli za Umeme",
+    "panels_desc": "Masanduku ya usambazaji, paneli za kudhibiti",
+    "cables": "Nyaya na Waya",
+    "cables_desc": "Aina zote za nyaya za umeme",
+    "ac_units": "Viyoyozi",
+    "ac_units_desc": "VRF, Split units, Aina ya Cassette",
+    "range_message": "Bidhaa Zinazopatikana: Transfoma, Paneli, Nyaya, Vifaa vya Kubadilisha, Vizuia Mzunguko, Motari, Pampu, Vifaa vya Mwanga, na vifaa vyote vya umeme."
+  },
+  "certifications": {
+    "title": "Vyeti"
+  },
+  "contact": {
+    "title": "Wasiliana Nasi",
+    "address": "Anuani",
+    "address_detail": "Kijangwani, S.L.P 4695 Posta - Zanzibar",
+    "phone": "Simu",
+    "email": "Barua Pepe",
+    "website": "Tovuti",
+    "form_name": "Jina Lako",
+    "form_email": "Barua Pepe Yako",
+    "form_subject": "Mada",
+    "form_message": "Ujumbe Wako",
+    "btn_send": "Tuma Ujumbe",
+    "thank_you": "Asante kwa kuwasiliana nasi. Tutakujibu hivi karibuni!"
+  },
+  "footer": {
+    "description": "Suluhisho za kitaalamu za uhandisi wa umeme tangu 2012. Tunajitolea kwa ubora na kuridhika kwa wateja.",
+    "quick_links": "Viungo Vya Haraka",
+    "working_hours": "Saa za Kufanya Kazi",
+    "monday_friday": "Jumatatu - Ijumaa: 8:00 AM - 5:00 PM",
+    "saturday": "Jumamosi: 8:00 AM - 1:00 PM",
+    "sunday": "Jumapili: Imefungwa",
+    "copyright": "ASAM Electrical Company Limited. Haki zote zimehifadhiwa."
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "projects": "Projects",
+    "products": "Products",
+    "contact": "Contact"
+  },
+  "hero": {
+    "badge_year": "EST. 2012",
+    "badge_registered": "CRB Registered",
+    "title_line": "Powering Tanzania's",
+    "title_highlight": "Electrical Future",
+    "static_text": "Delivering ",
+    "animated_excellence": "Excellence",
+    "animated_innovation": "Innovation",
+    "animated_reliability": "Reliability",
+    "animated_quality": "Quality",
+    "animated_safety": "Safety",
+    "description": "From skyscrapers to industrial complexes, we deliver excellence in electrical engineering, air conditioning, and complete building solutions. Trusted by government institutions, corporate giants, and private developers across Tanzania.",
+    "btn_projects": "Explore Our Work",
+    "btn_quote": "Get Free Quote",
+    "years_experience": "Years Experience",
+    "projects_completed": "Projects Completed",
+    "client_satisfaction": "Client Satisfaction",
+    "scroll_text": "Scroll to Explore"
+  },
+  "services": {
+    "title": "Our Services",
+    "electrical_installation": {
+      "title": "Electrical Installation",
+      "description": "Complete electrical wiring for residential, commercial, and industrial buildings with quality materials and professional installation."
+    },
+    "air_conditioning": {
+      "title": "Air Conditioning",
+      "description": "Supply, installation, and maintenance of all types of AC systems including VRF, split units, and central air conditioning."
+    },
+    "security_systems": {
+      "title": "Security Systems",
+      "description": "CCTV installation, electrical fences, access control systems, and comprehensive security solutions."
+    },
+    "electrical_products": {
+      "title": "Electrical Products",
+      "description": "Supply of transformers, panels, cables, and all electrical equipment with guaranteed quality."
+    },
+    "plumbing_services": {
+      "title": "Plumbing Services",
+      "description": "Complete plumbing installation, repair, and maintenance services for all types of buildings."
+    },
+    "ict_solutions": {
+      "title": "ICT Solutions",
+      "description": "Network infrastructure, telecommunications, and IT solutions for modern businesses."
+    }
+  },
+  "projects": {
+    "title": "Our Projects",
+    "completed": "Completed Projects",
+    "ongoing": "Ongoing Projects",
+    "view_all": "View All Projects",
+    "status_completed": "Completed",
+    "status_ongoing": "Ongoing",
+    "capacity": "Capacity",
+    "value": "Value"
+  },
+  "products": {
+    "title": "Our Products",
+    "transformers": "Transformers",
+    "transformers_desc": "Power transformers up to 25MVA",
+    "panels": "Electrical Panels",
+    "panels_desc": "Distribution boards, control panels",
+    "cables": "Cables & Wires",
+    "cables_desc": "All types of electrical cables",
+    "ac_units": "AC Units",
+    "ac_units_desc": "VRF, Split units, Cassette type",
+    "range_message": "Product Range: Transformers, Panels, Cables, Switchgears, Circuit Breakers, Motors, Pumps, Lighting Fixtures, and all electrical accessories."
+  },
+  "certifications": {
+    "title": "Certifications"
+  },
+  "contact": {
+    "title": "Contact Us",
+    "address": "Address",
+    "address_detail": "Kijangwani, P.O. Box 4695 Posta Office - Zanzibar",
+    "phone": "Phone",
+    "email": "Email",
+    "website": "Website",
+    "form_name": "Your Name",
+    "form_email": "Your Email",
+    "form_subject": "Subject",
+    "form_message": "Your Message",
+    "btn_send": "Send Message",
+    "thank_you": "Thank you for contacting us. We will get back to you soon!"
+  },
+  "footer": {
+    "description": "Professional electrical engineering solutions since 2012. Committed to excellence and customer satisfaction.",
+    "quick_links": "Quick Links",
+    "working_hours": "Working Hours",
+    "monday_friday": "Monday - Friday: 8:00 AM - 5:00 PM",
+    "saturday": "Saturday: 8:00 AM - 1:00 PM",
+    "sunday": "Sunday: Closed",
+    "copyright": "ASAM Electrical Company Limited. All rights reserved."
+  }
+}

@@ -17,35 +17,29 @@
       <div class="collapse navbar-collapse" id="navbarNav">
         <ul class="navbar-nav ms-auto">
           <li class="nav-item">
-            <router-link class="nav-link" to="/">Home</router-link>
+            <router-link class="nav-link" to="/">{{ $t('nav.home') }}</router-link>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="#services">Services</a>
+            <a class="nav-link" href="#services">{{ $t('nav.services') }}</a>
           </li>
           <li class="nav-item">
-            <router-link class="nav-link" to="/projects">Projects</router-link>
+            <router-link class="nav-link" to="/projects">{{ $t('nav.projects') }}</router-link>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="#products">Products</a>
+            <a class="nav-link" href="#products">{{ $t('nav.products') }}</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="#contact">Contact</a>
+            <a class="nav-link" href="#contact">{{ $t('nav.contact') }}</a>
           </li>
         </ul>
+
+        <!-- Language Switcher -->
+        <LanguageSwitcher />
       </div>
     </div>
   </nav>
 </template>
 
 <script setup>
-import { useRouter } from 'vue-router'
-
-const router = useRouter()
-
-const scrollToSection = (sectionId) => {
-  const element = document.getElementById(sectionId)
-  if (element) {
-    element.scrollIntoView({ behavior: 'smooth' })
-  }
-}
+import LanguageSwitcher from './LanguageSwitcher.vue'
 </script>
